@@ -1,0 +1,25 @@
+# Python bytecode & local caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Audio samples, synthetic datasets & trained artifacts
+*.wav
+*.m4a
+*.mp3
+*.ogg
+*.flac
+*.webm
+*.zip
+*.tar.bz2
+*.onnx
+*.onnx.json
+*.ckpt
+*.ckpt.tmp
+voice_sample_out/
+work/
+out/
+
+# Secrets & OS junk
+.env
+.DS_Store

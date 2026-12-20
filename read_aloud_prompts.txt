@@ -1,0 +1,22 @@
+=== Jarvis Custom Voice — 15-30s Read-Aloud Prompts (English) ===
+
+BEFORE RECORDING (CONSENT):
+- Record only your own voice, or a person who has explicitly agreed
+  to let you build a personal offline voice model for Jarvis.
+- Delete raw source recordings once you verify your downloaded .zip.
+
+RECORDING TIPS:
+- Find a quiet room (turn off fans, TV, and music).
+- Hold the phone/mic ~15-20 cm from your mouth, slightly off-center.
+- Speak in a calm, steady, natural tone (no shouting or whispering).
+- Any format works (.m4a, .wav, .mp3, .ogg, .flac); prep_and_validate.py
+  cleans and converts it automatically.
+
+--- OPTION A (Recommended for dhee-indic-f5, ~8-10 seconds) ---
+Hello, I am recording a short sample today so my assistant can speak clearly and naturally. The weather looks bright, and every word should sound calm and steady.
+
+--- OPTION B (Recommended for Qwen3-TTS, ~15-20 seconds) ---
+Good morning. Please check the schedule for today, set a quiet reminder for six thirty, and keep my notes ready offline. Clear pacing, crisp vowels, and natural pauses help the voice model capture every sound smoothly without rushing.
+
+IMPORTANT: Copy the EXACT words spoken into ref_text.txt (or REF_TEXT
+in the Kaggle notebook). Fix any word you changed while reading.
